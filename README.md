@@ -128,6 +128,45 @@ I am concerned about customers who have a negative experience. So for them, I wi
 
 
 
-6) Persona Tuning: Set the agent tone to Friendly, response length to Short, and define operational guidelines.
+6) Persona Tuning: Set the agent tone to Friendly, response length to Short, and define operational guidelines. I will configure an agent to setup appointments with our clients:
 
-7) Publish & Monitor: Deploy the agent using direct links, website embed scripts, or telephony lines, and monitor active transcripts via the Conversations log view.
+
+![Mona](https://github.com/aleriudoms-11/Building-custom-AI-Agents-with-Jotform.com/blob/main/Images/23image.png)
+
+
+
+![Mona](https://github.com/aleriudoms-11/Building-custom-AI-Agents-with-Jotform.com/blob/main/Images/24image.png)
+
+
+Here’s where you can select a form to collect data from your customers:
+
+
+![Mona](https://github.com/aleriudoms-11/Building-custom-AI-Agents-with-Jotform.com/blob/main/Images/25image.png)
+
+
+Here’s how you can train your chatbox with any information you would like them to convey to our customers:
+
+
+![Mona](https://github.com/aleriudoms-11/Building-custom-AI-Agents-with-Jotform.com/blob/main/Images/26image.png)
+
+
+7) Publish & Monitor: Deploy the agent using direct links, website embed scripts, or telephony lines, and monitor active transcripts via the Conversations log view:
+
+
+![Mona](https://github.com/aleriudoms-11/Building-custom-AI-Agents-with-Jotform.com/blob/main/Images/27image.png)
+
+
+
+8) Now let’s test it! Does it really work?
+
+
+![Mona](https://github.com/aleriudoms-11/Building-custom-AI-Agents-with-Jotform.com/blob/main/Images/29image.png)
+
+
+
+![Mona](https://github.com/aleriudoms-11/Building-custom-AI-Agents-with-Jotform.com/blob/main/Images/28image.png)
+
+
+IT WORKS! THANKS GUYS!
+
+
