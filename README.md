@@ -66,6 +66,35 @@ Start a new agent either from scratch or using a template. The AI agent becomes 
 - Paste static text details (hours, address, contact info) into the knowledge repository.
 - Conduct sample interactive chats to inject explicit Q&A responses.
 
+![Mona](https://github.com/aleriudoms-11/Building-custom-AI-Agents-with-Jotform.com/blob/main/Images/8image.png)
+
+
+
+![Mona](https://github.com/aleriudoms-11/Building-custom-AI-Agents-with-Jotform.com/blob/main/Images/9image.png)
+
+
+
+![Mona](https://github.com/aleriudoms-11/Building-custom-AI-Agents-with-Jotform.com/blob/main/Images/10image.png)
+
+
+
+![Mona](https://github.com/aleriudoms-11/Building-custom-AI-Agents-with-Jotform.com/blob/main/Images/11image.png)
+
+
+
+![Mona](https://github.com/aleriudoms-11/Building-custom-AI-Agents-with-Jotform.com/blob/main/Images/12image.png)
+
+
+
+I am concerned about customers who have a negative experience. So for them, I will create a new action. The agent will be able to send email to the customer if they flag us about a bad experience with our website:
+
+![Mona](https://github.com/aleriudoms-11/Building-custom-AI-Agents-with-Jotform.com/blob/main/Images/13image.png)
+
+
+
+
+
+
 5) Configuring Actions & Tools:
 - Set up an Action triggering an email to human support whenever user sentiment is flagged as negative.
 - Add a Tool connecting Google Calendar to handle appointment booking with defined durations and time windows.
