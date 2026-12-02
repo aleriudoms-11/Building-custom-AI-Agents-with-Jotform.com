@@ -31,14 +31,34 @@ To replicate the project configuration shown in the demonstration source, follow
 
 1) Channel Selection: Access the Jotform AI Agent Builder, choose the primary interaction channel (Standalone, Embeddable Chatbot, Voice, WhatsApp, or Messenger), and accept the program terms:
 
-![Mona]()
+![Mona](https://github.com/aleriudoms-11/Building-custom-AI-Agents-with-Jotform.com/blob/main/Images/1image.png)
 
-2) Agent Initialization: Select creation method (Start from Scratch, Form, Template, or Clone Yourself) and provide an initial descriptive prompt detailing the agent's core purpose.
 
-3) Design & Branding:
+![Mona](https://github.com/aleriudoms-11/Building-custom-AI-Agents-with-Jotform.com/blob/main/Images/2image.png)
+
+2) Agent Initialization: Select creation method (Start from Scratch, Form, Template, or Clone Yourself) and provide an initial descriptive prompt detailing the agent's core purpose:
+
+![Mona](https://github.com/aleriudoms-11/Building-custom-AI-Agents-with-Jotform.com/blob/main/Images/3image.png)
+
+Start a new agent either from scratch or using a template. The AI agent becomes the foundation for handling customer interactions, support requests, sales enquiries, and scheduling tasks:
+
+![Mona](https://github.com/aleriudoms-11/Building-custom-AI-Agents-with-Jotform.com/blob/main/Images/4image.png)
+
+
+![Mona](https://github.com/aleriudoms-11/Building-custom-AI-Agents-with-Jotform.com/blob/main/Images/5image.png)
+
+
+
+4) Design & Branding:
 - Select or generate an avatar using the built-in AI image generator.
 - Apply brand colors, upload company logos, and configure conversation header titles.
 - Customize the Welcome Page heading, description, and action buttons.
+
+![Mona](https://github.com/aleriudoms-11/Building-custom-AI-Agents-with-Jotform.com/blob/main/Images/6image.png)
+
+
+![Mona](https://github.com/aleriudoms-11/Building-custom-AI-Agents-with-Jotform.com/blob/main/Images/7image.png)
+
 
 4) Knowledge Base Training:
 - Add site URLs under the Link tab to crawl web pages.
