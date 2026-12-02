@@ -21,4 +21,36 @@ The primary objective of this project is to implement an automated, no-code cust
 
 ## Tech & Tools Used
 
+
+![Mona](https://github.com/aleriudoms-11/Building-custom-AI-Agents-with-Jotform.com/blob/main/Images/0image.png)
+
+
+## Step-by-Step Implementation Guide
+
+To replicate the project configuration shown in the demonstration source, follow these steps within the Jotform platform:
+
+1) Channel Selection: Access the Jotform AI Agent Builder, choose the primary interaction channel (Standalone, Embeddable Chatbot, Voice, WhatsApp, or Messenger), and accept the program terms:
+
 ![Mona]()
+
+2) Agent Initialization: Select creation method (Start from Scratch, Form, Template, or Clone Yourself) and provide an initial descriptive prompt detailing the agent's core purpose.
+
+3) Design & Branding:
+- Select or generate an avatar using the built-in AI image generator.
+- Apply brand colors, upload company logos, and configure conversation header titles.
+- Customize the Welcome Page heading, description, and action buttons.
+
+4) Knowledge Base Training:
+- Add site URLs under the Link tab to crawl web pages.
+- Upload Excel (.xlsx) files containing structured pricing or inventory tables.
+- Paste static text details (hours, address, contact info) into the knowledge repository.
+- Conduct sample interactive chats to inject explicit Q&A responses.
+
+5) Configuring Actions & Tools:
+- Set up an Action triggering an email to human support whenever user sentiment is flagged as negative.
+- Add a Tool connecting Google Calendar to handle appointment booking with defined durations and time windows.
+- Link existing Forms to handle product ordering within the conversational UI.
+
+6) Persona Tuning: Set the agent tone to Friendly, response length to Short, and define operational guidelines.
+
+7) Publish & Monitor: Deploy the agent using direct links, website embed scripts, or telephony lines, and monitor active transcripts via the Conversations log view.
