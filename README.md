@@ -91,14 +91,42 @@ I am concerned about customers who have a negative experience. So for them, I wi
 ![Mona](https://github.com/aleriudoms-11/Building-custom-AI-Agents-with-Jotform.com/blob/main/Images/13image.png)
 
 
-
-
-
-
 5) Configuring Actions & Tools:
 - Set up an Action triggering an email to human support whenever user sentiment is flagged as negative.
 - Add a Tool connecting Google Calendar to handle appointment booking with defined durations and time windows.
 - Link existing Forms to handle product ordering within the conversational UI.
+
+![Mona](https://github.com/aleriudoms-11/Building-custom-AI-Agents-with-Jotform.com/blob/main/Images/14image.png)
+
+
+
+![Mona](https://github.com/aleriudoms-11/Building-custom-AI-Agents-with-Jotform.com/blob/main/Images/15image.png)
+
+
+
+![Mona](https://github.com/aleriudoms-11/Building-custom-AI-Agents-with-Jotform.com/blob/main/Images/16image.png)
+
+
+
+![Mona](https://github.com/aleriudoms-11/Building-custom-AI-Agents-with-Jotform.com/blob/main/Images/17image.png)
+
+
+
+![Mona](https://github.com/aleriudoms-11/Building-custom-AI-Agents-with-Jotform.com/blob/main/Images/18image.png)
+
+
+
+![Mona](https://github.com/aleriudoms-11/Building-custom-AI-Agents-with-Jotform.com/blob/main/Images/19image.png)
+
+
+
+![Mona](https://github.com/aleriudoms-11/Building-custom-AI-Agents-with-Jotform.com/blob/main/Images/20image.png)
+
+
+
+![Mona](https://github.com/aleriudoms-11/Building-custom-AI-Agents-with-Jotform.com/blob/main/Images/21image.png)
+
+
 
 6) Persona Tuning: Set the agent tone to Friendly, response length to Short, and define operational guidelines.
 
